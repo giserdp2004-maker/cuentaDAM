@@ -1,47 +1,73 @@
+/**En esta clase tenemos un objeto Cuenta que nos muestra el saldo de la cuenta disponible en una cuenta
+ * 
+ * @autor Gisela
+ * @version 1.0
+ */
 public class Cuenta {
 	    private String numero;
 	    private float saldo;
-	    private String gisela;
 
-	    // Constructor de la clase Cuenta
+	    /**
+	     * Contructor de la clase cuenta
+	     * @param numCta: el numero de la cuenta
+	     * @param saldoCta: el saldo de la cuenta
+	     */
 	    public Cuenta(String numCta, float saldoCta) {
-	        // Número de la cuenta bancaria
-	        // Saldo de la cuenta bancaria en euros
 	        this.numero = numCta;
 	        this.saldo = saldoCta;
 	    }
 
-	    // Método para obtener el número de cuenta
+	    /**
+	     * Metodo getter para obtener el numero de la cuenta
+	     * @return numero: numero de la cuenta
+	     */
 	    public String getNumero() {
 	        return numero;
 	    }
 
-	    // Método para obtener el saldo de la cuenta
+	    /**
+	     * Metodo getter para obtener el saldo de la cuenta
+	     * @return saldo: el saldo de la cuenta
+	     */
 	    public float getSaldo() {
 	        return saldo;
 	    }
 
-	    // Método para asignar el número de cuenta
+	    /**
+	     * Metodo para asignar el numero de la cuenta
+	     * @param numCta: numero cuenta
+	     */
 	    public void setNumero(String numCta) {
 	        this.numero = numCta;
 	    }
 
-	    // Método para asignar el saldo de la cuenta
+	    /**
+	     * Método para asignar el saldo de la cuenta
+	     * @param saldoCta:saldo de la cuenta
+	     */
 	    public void setSaldo(float saldoCta) {
 	        this.saldo = saldoCta;
 	    }
 
-	    // Método para ingresar dinero en la cuenta
+	    /**
+	     *  Método para ingresar dinero en la cuenta
+	     * @param importe que ingresas en la cuenta
+	     */
 	    public void ingresarDinero(float importe) {
 	        this.saldo += importe;
 	    }
 
-	    // Método para extraer dinero de la cuenta
+	    /**
+	     *  Método para extraer dinero de la cuenta
+	     * @param importe que extraes de la cuenta
+	     */
 	    public void extraerDinero(float importe) {
 	        this.saldo -= importe;
 	    }
 
-	    // Método para mostrar los datos de la cuenta
+	    /**
+	     *  Método para mostrar los datos de la cuenta
+	     */
 	    public void mostrarCuenta() {
 	        System.out.println("N° cuenta: " + getNumero());
 	        System.out.println("Saldo: " + getSaldo() + " €");
