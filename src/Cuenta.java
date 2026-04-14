@@ -1,77 +1,91 @@
-/**En esta clase tenemos un objeto Cuenta que nos muestra el saldo de la cuenta disponible en una cuenta
+/**
+ * La clase Cuenta representa una cuenta bancaria con un número identificador
+ * y un saldo disponible.
  * 
- * @autor Gisela
+ * Permite consultar y modificar sus atributos, así como realizar operaciones
+ * básicas como ingresar y extraer dinero.
+ * 
+ * @author Gisela
  * @version 1.0
  */
 public class Cuenta {
-	    private String numero;
-	    private float saldo;
+    
+    /** Número identificador de la cuenta */
+    private String numero;
+    
+    /** Saldo disponible en la cuenta */
+    private float saldo;
 
-	    /**
-	     * Contructor de la clase cuenta
-	     * @param numCta: el numero de la cuenta
-	     * @param saldoCta: el saldo de la cuenta
-	     */
-	    public Cuenta(String numCta, float saldoCta) {
-	        this.numero = numCta;
-	        this.saldo = saldoCta;
-	    }
+    /**
+     * Constructor de la clase Cuenta.
+     * 
+     * @param numCta número de la cuenta
+     * @param saldoCta saldo inicial de la cuenta
+     */
+    public Cuenta(String numCta, float saldoCta) {
+        this.numero = numCta;
+        this.saldo = saldoCta;
+    }
 
-	    /**
-	     * Metodo getter para obtener el numero de la cuenta
-	     * @return numero: numero de la cuenta
-	     */
-	    public String getNumero() {
-	        return numero;
-	    }
+    /**
+     * Obtiene el número de la cuenta.
+     * 
+     * @return número de la cuenta
+     */
+    public String getNumero() {
+        return numero;
+    }
 
-	    /**
-	     * Metodo getter para obtener el saldo de la cuenta
-	     * @return saldo: el saldo de la cuenta
-	     */
-	    public float getSaldo() {
-	        return saldo;
-	    }
+    /**
+     * Obtiene el saldo actual de la cuenta.
+     * 
+     * @return saldo disponible
+     */
+    public float getSaldo() {
+        return saldo;
+    }
 
-	    /**
-	     * Metodo para asignar el numero de la cuenta
-	     * @param numCta: numero cuenta
-	     */
-	    public void setNumero(String numCta) {
-	        this.numero = numCta;
-	    }
+    /**
+     * Establece el número de la cuenta.
+     * 
+     * @param numCta nuevo número de cuenta
+     */
+    public void setNumero(String numCta) {
+        this.numero = numCta;
+    }
 
-	    /**
-	     * Método para asignar el saldo de la cuenta
-	     * @param saldoCta:saldo de la cuenta
-	     */
-	    public void setSaldo(float saldoCta) {
-	        this.saldo = saldoCta;
-	    }
+    /**
+     * Establece el saldo de la cuenta.
+     * 
+     * @param saldoCta nuevo saldo de la cuenta
+     */
+    public void setSaldo(float saldoCta) {
+        this.saldo = saldoCta;
+    }
 
-	    /**
-	     *  Método para ingresar dinero en la cuenta
-	     * @param importe que ingresas en la cuenta
-	     */
-	    public void ingresarDinero(float importe) {
-	        this.saldo += importe;
-	    }
+    /**
+     * Ingresa una cantidad de dinero en la cuenta.
+     * 
+     * @param importe cantidad a ingresar
+     */
+    public void ingresarDinero(float importe) {
+        this.saldo += importe;
+    }
 
-	    /**
-	     *  Método para extraer dinero de la cuenta
-	     * @param importe que extraes de la cuenta
-	     */
-	    public void extraerDinero(float importe) {
-	        this.saldo -= importe;
-	    }
+    /**
+     * Extrae una cantidad de dinero de la cuenta.
+     * 
+     * @param importe cantidad a extraer
+     */
+    public void extraerDinero(float importe) {
+        this.saldo -= importe;
+    }
 
-	    /**
-	     *  Método para mostrar los datos de la cuenta
-	     */
-	    public void mostrarCuenta() {
-	        System.out.println("N° cuenta: " + getNumero());
-	        System.out.println("Saldo: " + getSaldo() + " €");
-	    }
+    /**
+     * Muestra por consola los datos de la cuenta.
+     */
+    public void mostrarCuenta() {
+        System.out.println("N° cuenta: " + getNumero());
+        System.out.println("Saldo: " + getSaldo() + " €");
+    }
 }
-
-
