@@ -1,6 +1,7 @@
 public class Cuenta {
 	    private String numero;
 	    private float saldo;
+	    private String gisela;
 
 	    // Constructor de la clase Cuenta
 	    public Cuenta(String numCta, float saldoCta) {
